@@ -141,16 +141,18 @@ footer{max-width:760px;margin:0 auto;padding-block:0 36px;color:#fff;font-size:1
   <!-- PASSO 1: PIRATA -->
   <section data-so="pirata" aria-labelledby="s1p">
     <h2 id="s1p"><span class="slot">1</span>Instale o launcher e o modpack<img class="mini pixel" src="img/pokemon/1.png" alt="" width="56" height="56"></h2>
-    <div class="aviso alerta">Não use o TLauncher. Ele tem histórico de vírus e problemas de segurança.</div>
+    <div class="aviso alerta">Não use o TLauncher. Ele tem histórico de vírus e problemas de segurança. O SKLauncher também não serve mais: a versão nova tirou a conta offline.</div>
     <ol>
-      <li>Baixe o <b>SKLauncher</b>, que é gratuito e aceita conta offline: <a href="https://skmedix.pl/downloads" target="_blank" rel="noopener">skmedix.pl/downloads</a>.</li>
-      <li>Abra o SKLauncher e crie uma <b>conta offline</b> com o nome que você quer usar no servidor.</li>
+      <li>Instale o <b>Java 21</b> (gratuito): <a href="https://adoptium.net/temurin/releases/?version=21&amp;os=windows&amp;package=jre" target="_blank" rel="noopener">adoptium.net</a>. Baixe o arquivo <b>.msi</b> e clique em Avançar até o fim. Sem ele, o launcher não abre.</li>
+      <li>Baixe o <b>HMCL</b> (Hello Minecraft! Launcher), que é gratuito, de código aberto e aceita conta offline: <a href="https://github.com/HMCL-dev/HMCL/releases/latest" target="_blank" rel="noopener">github.com/HMCL-dev/HMCL</a>. Pegue o arquivo que termina em <b>.exe</b> (ex.: HMCL-3.17.3.exe).</li>
+      <li>Abra o HMCL. Se o Windows mostrar "O Windows protegeu o computador", clique em <b>Mais informações</b> › <b>Executar assim mesmo</b>. O launcher fica em inglês.</li>
+      <li>Clique em <b>No Accounts</b> (em cima, à esquerda) › escolha <b>Offline</b> › em <b>Username</b>, digite o nome que você quer usar no servidor (só letras, números e _, até 16) e confirme.</li>
       <li>Baixe o modpack oficial, na versão certa, por este botão:</li>
     </ol>
     <a class="btn grande" href="https://www.curseforge.com/api/v1/mods/1356598/files/8822048/download">⬇ Baixar All the Mons 1.3.0 (.zip, 83 MB)</a>
-    <ol start="4">
-      <li>No SKLauncher, vá em <b>Modpacks</b> › <b>Importar</b> (ou "Import") e escolha o arquivo <b>.zip</b> que você baixou. Não precisa descompactar.</li>
-      <li>Espere ele baixar os mods e clique em <b>Jogar</b>.</li>
+    <ol start="6">
+      <li>No HMCL, clique em <b>All Instances</b> › <b>Install Modpack</b> › <b>Import from Local File</b> e escolha o arquivo <b>.zip</b> que você baixou. Mais fácil ainda: arraste o .zip para dentro da janela do HMCL. Não precisa descompactar.</li>
+      <li>Espere ele baixar os mods (demora) e clique em <b>Start Game</b>.</li>
     </ol>
   </section>
 
@@ -163,7 +165,7 @@ footer{max-width:760px;margin:0 auto;padding-block:0 36px;color:#fff;font-size:1
   </section>
   <section data-so="pirata" aria-labelledby="s2p">
     <h2 id="s2p"><span class="slot">2</span>Dê memória ao jogo<img class="mini pixel" src="img/pokemon/4.png" alt="" width="56" height="56"></h2>
-    <p>São mais de 400 mods. No SKLauncher, abra as <b>configurações do modpack</b> (ou as configurações gerais) e coloque a memória em <b>8 GB</b> (8192 MB).</p>
+    <p>São mais de 400 mods. No HMCL, vá em <b>Settings</b> › <b>Memory</b>, desmarque <b>Automatically Allocate</b> e coloque <b>8 GB</b> (8192 MB). Faça isso antes do primeiro Start Game.</p>
     <div class="aviso alerta">Com menos de 8 GB, o jogo trava ou nem abre.</div>
     <div class="aviso dica">A primeira abertura demora alguns minutos. É normal: não feche o jogo.</div>
   </section>
@@ -212,7 +214,7 @@ footer{max-width:760px;margin:0 auto;padding-block:0 36px;color:#fff;font-size:1
       <div><dt>"Mismatched mods" ou "Incompatible"</dt><dd>O seu modpack não é o 1.3.0. Baixe de novo pelo botão do passo 1 e importe outra vez.</dd></div>
       <div><dt>Parado em "Connecting to the server…"</dt><dd>Feche o jogo inteiro, abra de novo e use o endereço com <code>:65216</code>.</dd></div>
       <div><dt>Esqueci a senha</dt><dd>Fale com o admin do servidor. Ele apaga o seu cadastro e você faz o <code>/register</code> de novo.</dd></div>
-      <div><dt>O servidor recusa o meu nome</dt><dd>Alguém com Minecraft original já usa esse nome. Crie a conta offline com outro nome.</dd></div>
+      <div><dt>O servidor recusa o meu nome</dt><dd>Alguém com Minecraft original já usa esse nome. Crie a conta offline no HMCL com outro nome.</dd></div>
       <div><dt>Lag nos primeiros dias</dt><dd>O mapa ainda está sendo preparado. Melhora sozinho.</dd></div>
     </dl>
   </section>
